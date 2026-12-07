@@ -11,7 +11,7 @@ int main()
     printf("Enter time : ");
     scanf("%f",&time);
 
-    si = (principal*time*rate);
+    si = (principal*time*rate)/100;
     printf("Total interest = %f",si);
 
     return 0; 
